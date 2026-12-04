@@ -1,8 +1,9 @@
 streamlit
-streamlit-webrtc
 groq
 chromadb
 pypdf
 python_weather
 asyncio
 qrcode
+shazamio
+streamlit_mic_recorder

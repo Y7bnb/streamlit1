@@ -10,7 +10,6 @@ pages = {
     ],
     "Chats": [
         st.Page("pages/Chatroom.py", title="**:rainbow[Chatroom]**", icon="💬"),
-        st.Page("pages/Voice_Chat.py", title="**:rainbow[Voice Chat]**", icon="🎙️")
     ],
     "Utilities": [
         st.Page("pages/BG_Remover.py", title="**:rainbow[BG Remover]**", icon="🌇", visibility="hidden"),
@@ -19,6 +18,7 @@ pages = {
         st.Page("pages/Weather.py", title="**:rainbow[Weather]**", icon="🌦️"),
         st.Page("pages/Image_Enhancer.py", title="**:rainbow[Image Enhancer]**", icon="🌇"),
         st.Page("pages/Text_to_Speech.py", title="**:rainbow[Text to Speech]**", icon="💬", visibility="hidden"),
+        st.Page("pages/Song_Recognizer.py", title="**:rainbow[Song Recognizer]**", icon="🎵")
     ],
 }
 
